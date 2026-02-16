@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(node --version:*)",
+      "Bash(npm --version:*)",
+      "Bash(npm create cloudflare@2:*)",
+      "Bash(git -C \"C:\\\\Users\\\\Pablo\\\\Documents\\\\Projects\\\\Android App\\\\cf-template\" ls-tree HEAD --name-only)",
+      "Bash(git -C:*)",
+      "Bash(rustup toolchain install:*)",
+      "Bash(rustup target add:*)"
+    ]
+  }
+}
